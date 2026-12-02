@@ -1,0 +1,18 @@
+# Changelog
+
+## 2026-12-02 — Meditating Dachshund
+
+Created the first editable Blender scene and textured GLB from `tmp/meditating dog 3d model.glb`. The cleanup welded coincident vertices, repaired 606 zero-area triangles, and simplified the surface for editing. The source GLB remains available locally.
+
+| Measurement | Source | Cleaned |
+| --- | ---: | ---: |
+| Triangles | 4,814,646 | 722,104 |
+| Height | 150.000 mm | 150.004 mm |
+| Zero-area triangles | 606 | 0 |
+| Connected components | 1 | 1 |
+
+Reopened the scene in Blender 5.2.1 LTS. The cleaned figure measures **91.786 × 90.550 × 150.004 mm** (width × depth × height). Mesh checks found zero non-manifold vertices and consistent winding. In the exported GLB, every geometric edge has two incident faces and all three embedded texture images match the originals byte for byte.
+
+A shape comparison sampled 100,000 source vertices against the cleaned surface. The 99th-percentile distance was 0.004 mm and the largest sampled distance was 0.096 mm.
+
+Added the [setup and transfer guide](README.md) and [project instructions](AGENTS.md). The finished files are [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) and [meditating-dachshund-clean.glb](meditating-dachshund-clean.glb) at the repository root. Git ignores temporary inputs and Blender numbered save versions.
