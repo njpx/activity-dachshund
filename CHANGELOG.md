@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 — One-piece edition kept as a Blender scene only
+
+Kept [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) at the user's request and removed its GLB and 3MF exports from the project. The scene is unchanged from commit `5a13405`. The two-piece files are unaffected.
+
 ## 2026-12-02 — Rebuilt clean wristbands
 
 Replaced both scanned wristbands with clean modelled bands in the [two-piece Blender scene](meditating-dachshund-two-piece.blend), [textured GLB](meditating-dachshund-two-piece.glb), and [print plate](meditating-dachshund-two-piece.3mf). The old bands had notched, wavy rims and cream paint bleeding onto the fur. Each new band follows the fitted forearm axis and the old band's taper, with straight rims and 0.3 mm rounded top edges. It sits about 0.1 mm proud of the old band surface and was fused into the dog with a boolean union, so the dog stays one solid. The left band is 9.25 mm wide and the right band is 8.95 mm wide, about 0.85 mm wider than before so they cover the old ragged rims. The bands use a new flat **Cream Wristband** material, like the cushion's flat olive. Repainted a 1.3 mm strip of fur texture beside each rim with the neighbouring fur colour and flattened the scanned normal map there. From above, the paw-side rims now show a crisp edge where the old bands blended into the paws.

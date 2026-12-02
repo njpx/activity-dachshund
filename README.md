@@ -17,9 +17,7 @@ git clone https://github.com/njpx/activity-dachshund.git
 cd activity-dachshund
 ```
 
-Open [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) to edit the figure. Its textures are packed. To use the cleaned model in another application, import [meditating-dachshund-clean.glb](meditating-dachshund-clean.glb). Both files contain the 150 mm meditating figure.
-
-To print the figure in one piece, open [meditating-dachshund-clean.3mf](meditating-dachshund-clean.3mf) in your slicer at 100% scale. The figure is upright with the cushion on the bed. Select your printer and filament before slicing.
+Open [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) to edit the one-piece 150 mm figure. Its textures are packed. Only the Blender scene is kept for the one-piece edition. To use it in another application or slicer, export a GLB or 3MF from Blender.
 
 ## Add a model
 
