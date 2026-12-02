@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — Fixed purge table and full black nose in the multicolour project
+
+Bambu Studio refused to slice [meditating-dachshund-two-piece-multicolor.3mf](meditating-dachshund-two-piece-multicolor.3mf) with "Purge volumes matrix do not match to the correct size". The X2D has two nozzles, so the project needs a 6 × 6 purge table and a purge multiplier for each nozzle. The file had only one of each. It now has 72 purge values and two multipliers, so the "partial purging volume set to 0" warning is also gone.
+
+The nose had brown patches on its upper left side, where baked highlights in the texture made the dark nose read as coat. The nose was repainted from the texture's dark area and the gaps along its edge were filled. It is now one black area of about 329 mm² (previously 290 mm²), matching the nose dome in the texture. 10,465 dog triangles are black.
+
+Bambu Studio 2.8.2 sliced both plates from the command line with no errors. Plate 1 takes about 9 h 29 min with 957 colour changes, and plate 2 takes 41 min. Both estimates are for one nozzle. Supports remain on (tree, PETG interface).
+
 ## 2026-12-02 — Multicolour Bambu Studio print project
 
 Added [meditating-dachshund-two-piece-multicolor.3mf](meditating-dachshund-two-piece-multicolor.3mf), a Bambu Studio project for the X2D 0.4 mm nozzle with the 0.20 mm Standard profile on a Textured PEI plate. Every dog triangle is colour-painted from the coat texture into these filament slots:
