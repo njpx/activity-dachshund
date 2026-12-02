@@ -1,5 +1,42 @@
 # Changelog
 
+## 2026-12-02 — Colour-split edition
+
+Added [meditating-dachshund-colour-split.blend](meditating-dachshund-colour-split.blend) and [meditating-dachshund-colour-split.3mf](meditating-dachshund-colour-split.3mf), made from the two-piece dog. The two-piece files are unchanged. The black, olive and cream areas are now separate glue-in parts, so only the tan markings are still painted onto the body.
+
+| Piece | Size in print orientation, mm | Volume | How it was made |
+| --- | --- | ---: | --- |
+| Body | 85.73 × 83.23 × 132.66 | 366.85 cm³ | Dog minus the four recess cutters |
+| Nose | 16.2 × 13.1 × 7.1 | 0.72 cm³ | Cut off at the plane of the nose's colour boundary, which is flat to within ±0.7 mm; prints on its flat back |
+| Headband front / back | 63.0 × 31.8 × 13.5 and 63.0 × 30.8 × 13.5 | 4.42 / 4.74 cm³ | Ring between two flat edges at −6.1 and +7.4 mm along the band axis, covering the old raised band; split front and back because a closed ring cannot pass over the crown; prints standing on its forehead edge |
+| Wristband left / right | 15.9 × 14.9 × 9.25 and 15.7 × 15.1 × 8.95 | 0.41 / 0.36 cm³ | C-shaped cuffs over the visible 200° and 214° of each wrist, 1.7 and 1.6 mm thick; the rest of each band is buried against the chest and other paw and stays in the body |
+| Cushion | 91.79 × 90.55 × 17.35 | 110.08 cm³ | Unchanged |
+
+Assembly details:
+- **Recesses:** the headband and cuff recesses go 1 mm below the surrounding surface, with 0.15 mm clearance on every side.
+- **Nose:** it glues onto a flat face. Matching 1.9 mm holes, 3 mm deep in the nose and 4 mm in the face, take a piece of 1.75 mm filament as a locating pin.
+- **Cuffs:** each cuff wraps 0.29 mm (left) and 0.17 mm (right) past halfway round the wrist, so it flexes slightly as it snaps on.
+
+The headband and cuffs are built parametrically from the measured surfaces. Offsetting the scanned surface folded it into tens of thousands of self-intersections, so that approach was dropped.
+
+Checks:
+- Every piece is watertight with zero self-intersections. Boolean intersection found 0 mm³ of overlap between each part and the body.
+- The body keeps 65 zero-area needle triangles along straight cut seams. They have no effect on printing.
+- Only the body needs supports. The headband halves, cuffs and nose have no overhangs steeper than 45°, apart from the 2.8 mm² roof of the nose's pin hole.
+- Reopened the saved scene. The assembled pieces and their loose copies share meshes, and all three textures are packed.
+
+The Bambu project has one plate per colour and uses the app-tested settings of the multicolour project:
+- Plate 1 holds the body, painted brown with the tan markings, with PETG as the support interface.
+- Plate 2 holds the cushion and both headband halves in olive.
+- Plate 3 holds the two cuffs in cream.
+- Plate 4 holds the nose in black.
+
+The command-line slicer confirmed each plate's filaments. Bambu Studio 2.8.2 opened the project and sliced all plates with no errors or warnings. Plate 1 takes 18 h 10 min and 367.5 g in the app, compared with 28 h 30 min and 520.6 g for the one-piece painted dog. Its brown/tan colour changes fall from about 950 to 551. The command-line slicer, which excludes filament-change time, gives these times:
+- Plate 1: 6 h 24 min.
+- Plate 2: 49 min and 43 g.
+- Plate 3: 4 min and 0.9 g.
+- Plate 4: 3 min and 0.6 g.
+
 ## 2026-12-02 — Multicolour project rebuilt in Bambu Studio's own layout
 
 The previous fix still failed in the Bambu Studio app with "Purge volumes matrix do not match to the correct size", even though the command-line slicer accepted it. The app stores each filament's settings once per X2D extruder variant (36 values for six filaments), together with filament IDs and a list of settings changed from the system presets. [meditating-dachshund-two-piece-multicolor.3mf](meditating-dachshund-two-piece-multicolor.3mf) had six values, blank IDs and an empty change list. The app therefore reset the purge table to zero, could not recalculate it, and dropped the support settings back to the preset's "off".

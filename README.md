@@ -10,6 +10,26 @@ For printing, open the [two-object 3MF](meditating-dachshund-two-piece.3mf) at 1
 
 For a multicolour print on a Bambu printer, open the [multicolour project](meditating-dachshund-two-piece-multicolor.3mf) in Bambu Studio. Plate 1 is the painted dog: brown, tan, olive, cream and black PLA, with PETG as the support interface (slot 6). Plate 2 is the olive cushion. Sync the AMS, map each slot to a spool (slots may share a spool), use a Textured PEI plate, and slice before printing. The dog rests directly on the cushion’s flat top. The cushion sliced without supports on the X2D 0.4 mm profile. Check supports under the dog’s overhangs.
 
+## Colour-split edition
+
+The [colour-split Blender scene](meditating-dachshund-colour-split.blend) shows the assembled figure at the back and every printable piece in front, lying in its print orientation:
+- **Body:** brown with painted tan markings.
+- **Nose:** black.
+- **Headband:** olive, in front and back halves.
+- **Wristband cuffs:** cream, one per wrist.
+- **Cushion:** olive.
+
+Each small part sits in a recess in the body with 0.15 mm of clearance for glue. The cuffs snap over the wrists. The nose lines up on a pin: push a 2 cm piece of 1.75 mm filament into the 1.9 mm holes in the nose and the face.
+
+Open the [colour-split Bambu project](meditating-dachshund-colour-split.3mf) in Bambu Studio. It has one plate per colour:
+
+| Plate | Pieces | Filament |
+| ---: | --- | --- |
+| 1 | Body | Slot 1 brown and slot 2 tan, with slot 6 PETG as the support interface |
+| 2 | Cushion and both headband halves | Slot 3 olive |
+| 3 | Both wristband cuffs | Slot 4 cream |
+| 4 | Nose | Slot 5 black |
+
 ## Start on another computer
 
 Install Blender (the first scene was verified with **5.2.1 LTS**) and clone the repository. A clone includes the model revisions that have been committed and pushed.
