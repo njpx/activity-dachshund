@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — Eleven-part print edition
+
+Created [meditating-dachshund-print-parts.blend](meditating-dachshund-print-parts.blend) and [meditating-dachshund-print-parts.glb](meditating-dachshund-print-parts.glb) from the restored figure. The assembly measures **91.786 × 90.550 × 150.004 mm**. The print edition follows the ear folds, cuff rims, headband edges, and cushion crease. It has two offset seat pegs, relieved glue joints, and a flat cushion underside with about 5,725 mm² of bed contact. A local repair closed a small folded patch near the foot on the print derivative.
+
+Reopened the Blender scene and imported the GLB in Blender 5.3.0. Both had 11 connected, watertight solids with consistent winding, positive face areas, and zero detected self-intersections. All three packed texture images match the master GLB byte for byte. Digital fit checks sampled the assembly and eight withdrawal distances along each fitting direction.
+
+The [print pack](meditating-dachshund-print-stls.zip) contains 11 individually oriented millimetre STLs, an [assembly guide](meditating-dachshund-print-guide.md), and a [parts illustration](meditating-dachshund-parts.jpg). Reopened and checked the STL meshes and sliced each in PrusaSlicer 2.9.4. With 0.20 mm layers and a 0.4 mm nozzle, organic supports used an estimated 13.8 cm³ across the set. Physical print and fit testing are pending.
+
 ## 2026-12-02 — Restored the preferred surface
 
 Restored [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) and [meditating-dachshund-clean.glb](meditating-dachshund-clean.glb) from `c66482c` at the user's request. Both files match that revision byte for byte, including the original coat shading and the 722,104-triangle mesh. The figure measures **91.786 × 90.550 × 150.004 mm** (width × depth × height).
