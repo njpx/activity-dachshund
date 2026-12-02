@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02 — Smoother meditating dachshund
+
+Smoothed the printable surface in [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) and [meditating-dachshund-clean.glb](meditating-dachshund-clean.glb). Matching close-ups under angled light show reduced rippling on the arm and ear while the paw creases and cuff remain distinct. Set the coat's normal-map strength to zero. All three texture images remain packed in the scene and embedded byte-for-byte in the GLB.
+
+Repaired a small self-intersecting patch where the leg meets the base. Reopened the scene and imported the export in Blender 5.3.0. Each contains one connected, watertight mesh with **722,072 triangles** and measures **91.786 × 90.550 × 150.004 mm** (width × depth × height). Both passed checks for consistent winding, positive face area, and zero self-intersections. Across 100,000 sampled vertices from the previous figure, 99% were within 0.147 mm of the revised surface.
+
 ## 2026-12-02 — Meditating Dachshund
 
 Created the first editable Blender scene and textured GLB from `tmp/meditating dog 3d model.glb`. The cleanup welded coincident vertices, repaired 606 zero-area triangles, and simplified the surface for editing. The source GLB remains available locally.

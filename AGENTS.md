@@ -4,6 +4,7 @@ This repository is a Blender workspace for dachshund-themed 3D products, includi
 
 - The user places incoming GLB models in the repository's `tmp/` folder. Use that folder for source uploads and temporary work. Save each finished editable .blend and cleaned .glb at the repository root for version control. Never stage or commit files from `tmp/`.
 - By default, start from the user's supplied GLB. Use Blender to remove stray geometry and simplify excess triangles while preserving the silhouette, surface detail, pose, scale, and materials. Verify the cleaned result by reopening it.
+- Aim for very smooth printable surfaces on every model. Inspect broad curves under angled light, smooth unintended ripples in the mesh itself, and preserve intentional creases and raised details. Also check the textured view for bumps introduced by the material.
 - Treat cleanup and product design as separate requests. Add attachment loops, case cavities, clicker mechanisms, or part splits when requested.
 - For 3D-printed designs, consider how each piece will sit on the print bed and minimize the support material it needs. When the user requests a split, aim for one printable part per color where practical. If a color-based split makes printing difficult, choose a division that prints more easily and explain the tradeoff.
 - Skip backup copies. Disable Blender's numbered save versions in project scripts or working sessions.
