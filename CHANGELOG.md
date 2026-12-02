@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02 — Smoother dog body
+
+Smoothed the scanned surface noise on the dog in the [two-piece Blender scene](meditating-dachshund-two-piece.blend), [textured GLB](meditating-dachshund-two-piece.glb), and [print plate](meditating-dachshund-two-piece.3mf). The fine streaks and mottling on the ears, back, cheeks, and body are gone, along with most small pits. Creases sharper than about 24°, such as the eyelids, smile, nostrils, paw creases, cap fold, and ear edges, were protected. The wristbands, a margin around them, and the flat base were left as built. Vertices moved only along their normals, so the texture stays in place, and the broad drift from smoothing was removed afterwards. 99% of vertices moved less than 0.08 mm and none moved more than 0.19 mm. The coat material, including its normal map, is unchanged. Repaired the touching surfaces this created in tight leg creases.
+
+The dog measures **85.73 × 88.80 × 132.66 mm** with 599,466 triangles, and its volume is 377.17 cm³ (previously 377.00 cm³). Reopened the scene and re-imported the GLB. The mesh is watertight, with zero self-intersections and zero zero-area faces. In the 3MF, every edge of both objects has two faces. Bambu Studio sliced the plate on the X2D 0.4 mm, 0.20 mm Standard profile in 663 layers, about 3 h 15 min. With supports disabled, it gives the same floating-regions warning for the dog.
+
 ## 2026-12-02 — One-piece edition kept as a Blender scene only
 
 Kept [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) at the user's request and removed its GLB and 3MF exports from the project. The scene is unchanged from commit `5a13405`. The two-piece files are unaffected.
