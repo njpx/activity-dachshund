@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-02 — Multicolour project rebuilt in Bambu Studio's own layout
+
+The previous fix still failed in the Bambu Studio app with "Purge volumes matrix do not match to the correct size", even though the command-line slicer accepted it. The app stores each filament's settings once per X2D extruder variant (36 values for six filaments), together with filament IDs and a list of settings changed from the system presets. [meditating-dachshund-two-piece-multicolor.3mf](meditating-dachshund-two-piece-multicolor.3mf) had six values, blank IDs and an empty change list. The app therefore reset the purge table to zero, could not recalculate it, and dropped the support settings back to the preset's "off".
+
+The settings are now written in the app's layout, using an app-saved six-filament X2D project as the template:
+- Filament values are taken from the stock Bambu PLA Basic and PETG Basic presets (IDs GFA00 and GFG00).
+- Process values are taken from the stock 0.20mm Standard @BBL X2D preset.
+- Only two overrides are listed: supports on, and filament 6 (PETG) as the support interface.
+- The purge table holds Bambu Studio's own recalculated volumes for both nozzles. Changes to or from PETG are 650 mm³.
+
+Opened the file in Bambu Studio 2.8.2. The purge table loaded with values, supports were ticked, and plate 1 sliced with no errors or warnings, using PETG for the support interface. The app estimates 1 d 4 h 30 min and 520.6 g for plate 1 with every filament on the main nozzle, because the AMS was not synced. The command-line slicer, which excludes filament-change time, gives 8 h 55 min with 950 colour changes. Plate 2 takes about 37 min.
+
 ## 2026-12-02 — Fixed purge table and full black nose in the multicolour project
 
 Bambu Studio refused to slice [meditating-dachshund-two-piece-multicolor.3mf](meditating-dachshund-two-piece-multicolor.3mf) with "Purge volumes matrix do not match to the correct size". The X2D has two nozzles, so the project needs a 6 × 6 purge table and a purge multiplier for each nozzle. The file had only one of each. It now has 72 purge values and two multipliers, so the "partial purging volume set to 0" warning is also gone.
