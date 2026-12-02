@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-02 — Multicolour Bambu Studio print project
+
+Added [meditating-dachshund-two-piece-multicolor.3mf](meditating-dachshund-two-piece-multicolor.3mf), a Bambu Studio project for the X2D 0.4 mm nozzle with the 0.20 mm Standard profile on a Textured PEI plate. Every dog triangle is colour-painted from the coat texture into these filament slots:
+
+| Slot | Filament | Used for |
+| ---: | --- | --- |
+| 1 | Brown PLA | Coat |
+| 2 | Tan PLA | Muzzle, cheeks, eyebrows, chest, belly, paws, feet |
+| 3 | Olive PLA | Headband and cushion |
+| 4 | Cream PLA | Wristbands |
+| 5 | Black PLA | Nose |
+| 6 | PETG Basic | Support interface |
+
+Colours were classified by hue and brightness so baked shading and highlights don't count as markings. Patches under 6 mm² were merged into their surroundings, and the nose was selected from its tip. Plate 1 holds the dog and plate 2 the olive cushion. Tree supports print their base in brown PLA and their interface in PETG. The PLA and PETG slots use the fully resolved stock Bambu PLA Basic and PETG Basic presets. Bambu Studio assigns nozzles automatically ("Auto For Flush").
+
+Bambu Studio 2.8.2 re-sliced the saved file from the command line with all filaments on one nozzle. Plate 1 took about 9 h 16 min with 926 colour changes and about 241 g of filament including purge. Plate 2 took 41 min with about 40 g of olive. No warnings. The command line cannot redraw the file's preview images, so re-slice in Bambu Studio with the printer and AMS synced so it can split filaments across both nozzles. The plain [two-piece 3MF](meditating-dachshund-two-piece.3mf) remains for other slicers.
+
 ## 2026-12-02 — Smoother dog body
 
 Smoothed the scanned surface noise on the dog in the [two-piece Blender scene](meditating-dachshund-two-piece.blend), [textured GLB](meditating-dachshund-two-piece.glb), and [print plate](meditating-dachshund-two-piece.3mf). The fine streaks and mottling on the ears, back, cheeks, and body are gone, along with most small pits. Creases sharper than about 24°, such as the eyelids, smile, nostrils, paw creases, cap fold, and ear edges, were protected. The wristbands, a margin around them, and the flat base were left as built. Vertices moved only along their normals, so the texture stays in place, and the broad drift from smoothing was removed afterwards. 99% of vertices moved less than 0.08 mm and none moved more than 0.19 mm. The coat material, including its normal map, is unchanged. Repaired the touching surfaces this created in tight leg creases.
