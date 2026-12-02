@@ -2,6 +2,12 @@
 
 A Blender project for dachshund figures, keychains, inhaler cases, and clickers. Finished Blender scenes and cleaned GLB exports live at the repository root for version control. The ignored `tmp/` folder holds incoming models and temporary work.
 
+## Separate dog and cushion
+
+Open the [two-piece Blender scene](meditating-dachshund-two-piece.blend) to see the assembled figure at the back, with the loose dog on the front left and the cushion on the front right. Each loose piece shares its mesh with the corresponding assembled piece, so mesh edits appear in both. The [two-piece GLB](meditating-dachshund-two-piece.glb) preserves the textured dog, its flat cream wristbands, and the smooth olive cushion.
+
+For printing, open the [two-object 3MF](meditating-dachshund-two-piece.3mf) at 100% scale. Both pieces sit on their flat faces, side by side. The wristband triangles carry a separate cream base material for multi-colour painting. The dog rests directly on the cushion’s flat top. The cushion sliced without supports on the X2D 0.4 mm profile. Check supports under the dog’s overhangs.
+
 ## Start on another computer
 
 Install Blender (the first scene was verified with **5.2.1 LTS**) and clone the repository. A clone includes the model revisions that have been committed and pushed.

@@ -1,5 +1,46 @@
 # Changelog
 
+## 2026-12-02 — Rebuilt clean wristbands
+
+Replaced both scanned wristbands with clean modelled bands in the [two-piece Blender scene](meditating-dachshund-two-piece.blend), [textured GLB](meditating-dachshund-two-piece.glb), and [print plate](meditating-dachshund-two-piece.3mf). The old bands had notched, wavy rims and cream paint bleeding onto the fur. Each new band follows the fitted forearm axis and the old band's taper, with straight rims and 0.3 mm rounded top edges. It sits about 0.1 mm proud of the old band surface and was fused into the dog with a boolean union, so the dog stays one solid. The left band is 9.25 mm wide and the right band is 8.95 mm wide, about 0.85 mm wider than before so they cover the old ragged rims. The bands use a new flat **Cream Wristband** material, like the cushion's flat olive. Repainted a 1.3 mm strip of fur texture beside each rim with the neighbouring fur colour and flattened the scanned normal map there. From above, the paw-side rims now show a crisp edge where the old bands blended into the paws.
+
+Also repaired 12 small self-intersections around the ears, cap, arms, and legs, plus 3 degenerate slivers under the dog, moving no point more than 0.03 mm.
+
+| Part | Dimensions in mm, width × depth × height | Triangles |
+| --- | --- | ---: |
+| Dog | 85.73 × 88.79 × 132.65 | 599,466 (65,618 cream) |
+| Cushion | 91.79 × 90.55 × 17.35 | 56,832 |
+
+Reopened the saved scene and re-imported the GLB. The dog is one watertight mesh shared by the assembled and loose copies. It has zero self-intersections and zero zero-area faces, and its volume is 377.0 cm³. All three textures are packed. In the 3MF, every edge of both objects has two faces, and both pieces sit at Z = 0. The 3MF tags the wristband triangles with a cream base material, the rest of the dog with brown and the cushion with olive. Bambu Studio sliced both parts with the X2D 0.4 mm nozzle, 0.20 mm Standard profile, and Bambu PLA Basic: 663 layers, about 3 h 15 min. With supports disabled, it warns that the dog has floating regions.
+
+## 2026-12-02 — Smoother cream wristbands
+
+Refined the raised rims on both wrists in the [two-piece Blender scene](meditating-dachshund-two-piece.blend), [textured GLB](meditating-dachshund-two-piece.glb), and [print plate](meditating-dachshund-two-piece.3mf). The largest local mesh adjustment was 0.503 mm. Filtered the color texture and softened the scanned normal detail locally around the cream edges. The assembled and loose dogs share the revised mesh. The assembled height is 150.001 mm.
+
+Inspected both wrists under angled light. Reopened the saved files and compared the dog’s triangle coordinates and texture across all three formats. Bambu Studio sliced the two manifold parts with the X2D 0.4 mm nozzle and 0.20 mm Standard profile. The dog still triggers an overhang warning with supports disabled.
+
+## 2026-12-02 — Blender layout for inspecting split parts
+
+Set the opening view in [the two-piece Blender scene](meditating-dachshund-two-piece.blend) to show the assembled figure at the back and both loose parts on the ground in front. The dog sits on the left and the cushion on the right. Reopened the saved scene data and verified four objects in the collection and view layer, sharing two meshes. The printable 3MF contains one of each physical piece.
+
+## 2026-12-02 — Separate dog and smooth cushion
+
+Added [an editable assembly](meditating-dachshund-two-piece.blend), [a textured GLB](meditating-dachshund-two-piece.glb), and [a print plate with two independent objects](meditating-dachshund-two-piece.3mf). The original one-piece edition remains available. The new cushion has an untextured olive material, a rounded elliptical rim, and flat top and bottom faces. The mating plane is 17.35 mm above the assembled base. The dog has a flat underside for printing and gluing.
+
+| Part | Dimensions in mm, width × depth × height | Triangles |
+| --- | --- | ---: |
+| Dog | 85.73 × 88.78 × 132.65 | 543,202 |
+| Cushion | 91.79 × 90.55 × 17.35 | 56,832 |
+
+Reopened the Blender data and checked both scene objects, their mesh coordinates, face indices, and material assignments. The dog’s seat lies wholly inside the cushion’s flat top. Inspected assembled and separated previews from the GLB. Bambu Studio 2.8.2 identified each 3MF object as one manifold part and sliced both on the X2D 0.4 mm Standard 0.20 mm profile. With supports disabled it flagged overhangs on the dog. Physical print testing is pending.
+
+
+## 2026-12-02 — Flat print base for the meditating dachshund
+
+Flattened the recessed cushion underside to Z = 0 in [the Blender scene](meditating-dachshund-clean.blend), [the GLB](meditating-dachshund-clean.glb), and [the one-piece print file](meditating-dachshund-clean.3mf). The bed contact measures **86.50 × 84.16 mm** and covers **5,702 mm²**. The rounded side blends into the flat base within the lowest 4.8 mm. The flat area uses a smooth brown sampled from the original underside. Overall dimensions are **91.786 × 90.550 × 150.001 mm**.
+
+Reopened all three files for a geometry comparison and matched all 722,104 triangles and their texture coordinates. The contact surface has one perimeter and no holes. Horizontal sections at 0.10 and 0.20 mm each form one closed outline. Bambu Studio 2.8.2 sliced the 3MF as one manifold part in 750 layers using the X2D 0.4 mm nozzle and 0.20 mm Standard profile. Its support-disabled test flagged overhangs higher on the figure.
+
 ## 2026-12-02 — One-piece 3MF print export
 
 Exported [meditating-dachshund-clean.3mf](meditating-dachshund-clean.3mf) from the restored Blender scene. The figure sits upright on its cushion and measures **91.786 × 90.550 × 150.004 mm**. Reopened the 3MF with lib3mf and verified all 722,104 triangles against the scene, the embedded coat texture against the GLB, and the base at Z = 0.

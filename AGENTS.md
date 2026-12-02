@@ -7,6 +7,7 @@ This repository is a Blender workspace for dachshund-themed 3D products, includi
 - Aim for very smooth printable surfaces on every model. Inspect broad curves under angled light, smooth unintended ripples in the mesh itself, and preserve intentional creases and raised details. Also check the textured view for bumps introduced by the material.
 - Treat cleanup and product design as separate requests. Add attachment loops, case cavities, clicker mechanisms, or part splits when requested.
 - For 3D-printed designs, consider how each piece will sit on the print bed and minimize the support material it needs. When the user requests a split, aim for one printable part per color where practical. If a color-based split makes printing difficult, choose a division that prints more easily and explain the tradeoff.
+- For split models, show the assembled model at the back of the editable Blender scene and one linked copy of each loose piece in front. Frame the opening view so every part is visible. Include only the required physical pieces in print exports.
 - Skip backup copies. Disable Blender's numbered save versions in project scripts or working sessions.
 - Keep only one Blender instance open at a time. Reuse the existing session to open or reload a scene, preserving any unsaved edits first.
 - Use repository-relative paths in documentation. Pack textures into editable Blender scenes so they travel with the file.
