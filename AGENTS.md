@@ -3,8 +3,10 @@
 This repository is a Blender workspace for dachshund-themed 3D products, including keychains, inhaler cases, clickers, and figures.
 
 - The user places incoming GLB models in the repository's `tmp/` folder. Use that folder for source uploads and temporary work. Save each finished editable .blend and cleaned .glb at the repository root for version control. Never stage or commit files from `tmp/`.
-- Use Blender for model cleanup. Inspect the supplied mesh and preserve its pose, scale, recognizable features, and materials. Verify the cleaned result by reopening it.
+- By default, start from the user's supplied GLB. Use Blender to remove stray geometry and simplify excess triangles while preserving the silhouette, surface detail, pose, scale, and materials. Verify the cleaned result by reopening it.
 - Treat cleanup and product design as separate requests. Add attachment loops, case cavities, clicker mechanisms, or part splits when requested.
+- For 3D-printed designs, consider how each piece will sit on the print bed and minimize the support material it needs. When the user requests a split, aim for one printable part per color where practical. If a color-based split makes printing difficult, choose a division that prints more easily and explain the tradeoff.
 - Skip backup copies. Disable Blender's numbered save versions in project scripts or working sessions.
 - Use repository-relative paths in documentation. Pack textures into editable Blender scenes so they travel with the file.
 - Update `CHANGELOG.md` after each model or product change. Record the filenames, dimensions, and checks that matter for the next session. Update `README.md` when the setup or transfer process changes.
+- When the work is complete or the user says “good,” save any Blender edits to the editable `.blend` file and commit the task's changes, including any updated models, code, and documentation.
