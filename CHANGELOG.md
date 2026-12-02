@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 — Restored the preferred surface
+
+Restored [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) and [meditating-dachshund-clean.glb](meditating-dachshund-clean.glb) from `c66482c` at the user's request. Both files match that revision byte for byte, including the original coat shading and the 722,104-triangle mesh. The figure measures **91.786 × 90.550 × 150.004 mm** (width × depth × height).
+
 ## 2026-12-02 — Smoother meditating dachshund
 
 Smoothed the printable surface in [meditating-dachshund-clean.blend](meditating-dachshund-clean.blend) and [meditating-dachshund-clean.glb](meditating-dachshund-clean.glb). Matching close-ups under angled light show reduced rippling on the arm and ear while the paw creases and cuff remain distinct. Set the coat's normal-map strength to zero. All three texture images remain packed in the scene and embedded byte-for-byte in the GLB.
