@@ -22,5 +22,6 @@ To print the figure in one piece, open [meditating-dachshund-clean.3mf](meditati
 3. Pack textures using **File → External Data → Pack Resources** and save the editable scene at the repository root. Export the cleaned GLB beside it with the same base name. Use zero numbered save versions for project saves.
 4. Reopen the results, check the dimensions, geometry and materials, and record the filenames and checks in [CHANGELOG.md](CHANGELOG.md).
 5. Include the root scene, export, and documentation in the project commit. Keep `tmp/` ignored.
+6. Push the current branch to GitHub after every commit so the files are available from the repository.
 
 See [AGENTS.md](AGENTS.md) for project conventions.

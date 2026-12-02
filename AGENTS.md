@@ -12,3 +12,4 @@ This repository is a Blender workspace for dachshund-themed 3D products, includi
 - Use repository-relative paths in documentation. Pack textures into editable Blender scenes so they travel with the file.
 - Update `CHANGELOG.md` after each model or product change. Record the filenames, dimensions, and checks that matter for the next session. Update `README.md` when the setup or transfer process changes.
 - When the work is complete or the user says “good,” save any Blender edits to the editable `.blend` file and commit the task's changes, including any updated models, code, and documentation.
+- After every commit, push the current branch to GitHub and verify that the commit is visible on the remote branch.
